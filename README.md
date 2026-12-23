@@ -65,13 +65,13 @@ CSE graduate with hands-on experience in **Artificial Intelligence, Machine Lear
 <h1>🏅</h1>
 <b>Freelancer Crest</b><br/>
 <sub>July 2026</sub><br/><br/>
-<sub>Received a crest for my work as a freelancer · [platform]</sub>
+<sub>Received a crest for my work as a freelancer ·</sub>
 </td>
 <td align="center" width="230" valign="top">
 <h1>📰</h1>
 <b>First Newspaper Article</b><br/>
 <sub>[Month Year]</sub><br/><br/>
-<sub>Wrote about <b>cyberbullying</b> and online safety · [newspaper name]</sub>
+<sub>Wrote about <b>cyberbullying</b> and online safety · [Dainik Ittefaq]</sub>
 </td>
 <td align="center" width="230" valign="top">
 <h1>🥇</h1>
