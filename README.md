@@ -150,7 +150,7 @@ Full-stack AI agent that prioritizes and manages daily tasks with a smooth, resp
 <h3>✍️ <a href="https://github.com/mahiamOmO/Grammar-correction-agent">Grammar Correction Agent</a></h3>
 AI agent that finds and fixes grammar mistakes in text.<br/><br/>
 <p><img src="https://img.shields.io/badge/AI%20Agent-38BDF8?style=flat-square&labelColor=0d1117"/></p>
-<a href="https://github.com/mahiamOmO/GRAMMAR_REPO_NAME"><img src="https://img.shields.io/badge/View%20Code-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/mahiamOmO/Grammar-correction-agent"><img src="https://img.shields.io/badge/View%20Code-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a>
 </td>
 <td width="420" align="center" valign="top">
 <h3>📧 <a href="https://github.com/mahiamOmO/Email-summarization-agent">Email Summarization Agent</a></h3>
