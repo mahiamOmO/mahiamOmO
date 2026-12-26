@@ -161,10 +161,10 @@ AI agent that turns emails into short summaries.<br/><br/>
 </tr>
 <tr>
 <td colspan="2" align="center" valign="top">
-<h3>🎓 <a href="[https://github.com/mahiamOmO/UAP-Alumni-Connect](https://github.com/mahiamOmO/uap-alumni-connect-website)">UAP Alumni Connect</a></h3>
+<h3>🎓 <a href="https://github.com/mahiamOmO/uap-alumni-connect-website">UAP Alumni Connect</a></h3>
 Platform connecting UAP alumni, students and faculty through profiles and networking.<br/><br/>
 <p><img src="https://img.shields.io/badge/React-38BDF8?style=flat-square&labelColor=0d1117"/> <img src="https://img.shields.io/badge/Firebase%20Auth-A78BFA?style=flat-square&labelColor=0d1117"/> <img src="https://img.shields.io/badge/Supabase-34D399?style=flat-square&labelColor=0d1117"/> <img src="https://img.shields.io/badge/PostgreSQL-F472B6?style=flat-square&labelColor=0d1117"/> <img src="https://img.shields.io/badge/Express-FBBF24?style=flat-square&labelColor=0d1117"/></p>
-<a href="[https://github.com/mahiamOmO/UAP-Alumni-Connect](https://github.com/mahiamOmO/uap-alumni-connect-website)"><img src="https://img.shields.io/badge/View%20Code-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/mahiamOmO/uap-alumni-connect-website"><img src="https://img.shields.io/badge/View%20Code-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a>
 </td>
 </tr>
 </table>
