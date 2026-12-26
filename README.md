@@ -132,33 +132,44 @@ CSE graduate with hands-on experience in **Artificial Intelligence, Machine Lear
 <div align="center">
 <table>
 <tr>
-<td width="420" valign="top">
+<td width="420" align="center" valign="top">
 <h3>📉 <a href="https://github.com/mahiamOmO/Failure-Risk-Prediction">Failure Risk Prediction</a></h3>
 Web app that predicts product failure risk on the TPS dataset with an XGBoost model and real-time predictions.<br/><br/>
-<sub><b>Flask · XGBoost · Scikit-learn · Pandas · NumPy</b></sub>
+<p><img src="https://img.shields.io/badge/Flask-38BDF8?style=flat-square&labelColor=0d1117"/> <img src="https://img.shields.io/badge/XGBoost-A78BFA?style=flat-square&labelColor=0d1117"/> <img src="https://img.shields.io/badge/Scikit--learn-34D399?style=flat-square&labelColor=0d1117"/> <img src="https://img.shields.io/badge/Pandas-F472B6?style=flat-square&labelColor=0d1117"/> <img src="https://img.shields.io/badge/NumPy-FBBF24?style=flat-square&labelColor=0d1117"/></p>
+<a href="https://github.com/mahiamOmO/Failure-Risk-Prediction"><img src="https://img.shields.io/badge/View%20Code-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a>
 </td>
-<td width="420" valign="top">
+<td width="420" align="center" valign="top">
 <h3>🤖 <a href="https://github.com/mahiamOmO/Daily-task-prioritization-agent">Daily Task Prioritization Agent</a></h3>
 Full-stack AI agent that prioritizes and manages daily tasks with a smooth, responsive interface.<br/><br/>
-<sub><b>Next.js · TypeScript · FastAPI · Tailwind · shadcn/ui</b></sub>
+<p><img src="https://img.shields.io/badge/Next.js-38BDF8?style=flat-square&labelColor=0d1117"/> <img src="https://img.shields.io/badge/TypeScript-A78BFA?style=flat-square&labelColor=0d1117"/> <img src="https://img.shields.io/badge/FastAPI-34D399?style=flat-square&labelColor=0d1117"/> <img src="https://img.shields.io/badge/Tailwind-F472B6?style=flat-square&labelColor=0d1117"/> <img src="https://img.shields.io/badge/shadcn%2Fui-FBBF24?style=flat-square&labelColor=0d1117"/></p>
+<a href="https://github.com/mahiamOmO/Daily-task-prioritization-agent"><img src="https://img.shields.io/badge/View%20Code-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a>
 </td>
 </tr>
 <tr>
-<td width="420" valign="top">
-<h3>📚 Books Vibes</h3>
-Django online bookstore where users browse books, add to cart and place orders.<br/><br/>
-<sub><b>Django · SQLite · Bootstrap · JavaScript</b></sub>
+<td width="420" align="center" valign="top">
+<h3>✍️ <a href="https://github.com/mahiamOmO/GRAMMAR_REPO_NAME">Grammar Correction Agent</a></h3>
+AI agent that finds and fixes grammar mistakes in text.<br/><br/>
+<p><img src="https://img.shields.io/badge/AI%20Agent-38BDF8?style=flat-square&labelColor=0d1117"/></p>
+<a href="https://github.com/mahiamOmO/GRAMMAR_REPO_NAME"><img src="https://img.shields.io/badge/View%20Code-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a>
 </td>
-<td width="420" valign="top">
+<td width="420" align="center" valign="top">
+<h3>📧 <a href="https://github.com/mahiamOmO/Email-summarization-agent">Email Summarization Agent</a></h3>
+AI agent that turns emails into short summaries.<br/><br/>
+<p><img src="https://img.shields.io/badge/AI%20Agent-38BDF8?style=flat-square&labelColor=0d1117"/></p>
+<a href="https://github.com/mahiamOmO/Email-summarization-agent"><img src="https://img.shields.io/badge/View%20Code-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="top">
 <h3>🎓 <a href="https://github.com/mahiamOmO/UAP-Alumni-Connect">UAP Alumni Connect</a></h3>
 Platform connecting UAP alumni, students and faculty through profiles and networking.<br/><br/>
-<sub><b>React · Firebase Auth · Supabase · PostgreSQL · Express</b></sub>
+<p><img src="https://img.shields.io/badge/React-38BDF8?style=flat-square&labelColor=0d1117"/> <img src="https://img.shields.io/badge/Firebase%20Auth-A78BFA?style=flat-square&labelColor=0d1117"/> <img src="https://img.shields.io/badge/Supabase-34D399?style=flat-square&labelColor=0d1117"/> <img src="https://img.shields.io/badge/PostgreSQL-F472B6?style=flat-square&labelColor=0d1117"/> <img src="https://img.shields.io/badge/Express-FBBF24?style=flat-square&labelColor=0d1117"/></p>
+<a href="https://github.com/mahiamOmO/UAP-Alumni-Connect"><img src="https://img.shields.io/badge/View%20Code-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a>
 </td>
 </tr>
 </table>
 </div>
 
-<br/>
 
 ## 🎓 Education
 
